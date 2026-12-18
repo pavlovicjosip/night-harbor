@@ -1,0 +1,5 @@
+{
+  "name": "night-harbor",
+  "owner": { "name": "pavlovicjosip" },
+  "plugins": [{ "name": "night-harbor", "source": "./" }]
+}
