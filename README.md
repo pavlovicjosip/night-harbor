@@ -1,6 +1,6 @@
 # Night Harbor
 
-![Night Harbor in the Claude desktop app (mock-up)](assets/preview.png)
+![Night Harbor in the Claude desktop app, with example content](assets/preview.png)
 
 A dark cyan look for the Claude desktop app: tinted near-black surfaces, a `#3edae8` accent, frosted panels and a slowly breathing art-deco harbor skyline with a sweeping searchlight as the backdrop. Dark mode only. The animation stops when the system's reduced-motion setting is on.
 
