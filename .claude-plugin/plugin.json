@@ -1,1 +1,1 @@
-{ "name": "night-harbor", "version": "0.1.0", "description": "Night Harbor: a dark cyan look over a glowing night skyline.", "icon": "./.claude-plugin/icon.png" }
+{ "name": "night-harbor", "version": "0.1.0", "description": "Night Harbor: a dark cyan look over a glowing night skyline.", "icon": "./.claude-plugin/icon.png", "license": "MIT" }

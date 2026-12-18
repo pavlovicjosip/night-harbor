@@ -26,3 +26,7 @@ In the desktop app, where `/plugin` does not run: click **+** next to the prompt
 
 - **Readability:** raise the glass `opacity` (0.78) in `hooks/register.tsx`.
 - **Skyline:** the backdrop is the SVG string in `hooks/scene.ts`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
