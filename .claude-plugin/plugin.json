@@ -1,1 +1,10 @@
-{ "name": "night-harbor", "version": "0.1.0", "description": "Night Harbor: a dark cyan look over a glowing night skyline.", "icon": "./.claude-plugin/icon.png", "license": "MIT" }
+{
+  "name": "night-harbor",
+  "version": "0.1.0",
+  "description": "Night Harbor: a dark cyan look over a glowing night skyline.",
+  "author": { "name": "Josip Pavlovic", "url": "https://github.com/pavlovicjosip" },
+  "homepage": "https://github.com/pavlovicjosip/night-harbor",
+  "repository": "https://github.com/pavlovicjosip/night-harbor",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT"
+}
